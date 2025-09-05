@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="16x16" href="imagenes/logo.jpg" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#6366f1" />
+    <title>🍰 Postres Artesanales | El sazón de Juanita</title>
+    <meta
+      name="description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <!-- Open Graph -->
+    <meta property="og:title" content="🍰 Postres Artesanales | El sazón de Juanita" />
+    <meta
+      property="og:description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <meta property="og:image" content="imagenes/logo.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tusitio.com/postres.html" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="🍰 Postres Artesanales | El sazón de Juanita" />
+    <meta
+      name="twitter:description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <meta name="twitter:image" content="imagenes/logo.jpg" />
+    
+    <style>
+      /* 🎨 NUEVA PALETA DE COLORES MODERNA Y ELEGANTE 🎨 */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        /* Paleta de colores moderna - Tema Sunset Vibes */
+        --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        --warm-gradient: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        --cool-gradient: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        --sunset-gradient: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+        --ocean-gradient: linear-gradient(135deg, #2196F3 0%, #21CBF3 100%);
+        --forest-gradient: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        
+        /* Colores base */
+        --indigo: #6366f1;
+        --purple: #8b5cf6;
+        --pink: #ec4899;
+        --rose: #f43f5e;
+        --orange: #f97316;
+        --amber: #f59e0b;
+        --emerald: #10b981;
+        --cyan: #06b6d4;
+        
+        /* Colores de texto */
+        --text-primary: #1f2937;
+        --text-secondary: #6b7280;
+        --text-light: #ffffff;
+        --text-muted: #9ca3af;
+        
+        /* Fondos */
+        --bg-primary: #ffffff;
+        --bg-secondary: #f9fafb;
+        --bg-dark: #111827;
+        --bg-card: rgba(255, 255, 255, 0.9);
+        
+        /* Sombras modernas */
+        --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        --shadow-colored: 0 20px 25px -5px rgba(99, 102, 241, 0.1), 0 10px 10px -5px rgba(99, 102, 241, 0.04);
+        
+        /* Glassmorphism */
+        --glass-bg: rgba(255, 255, 255, 0.25);
+        --glass-border: rgba(255, 255, 255, 0.18);
+        --glass-dark: rgba(17, 24, 39, 0.8);
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.6;
+        color: var(--text-primary);
+        background: var(--primary-gradient);
+        min-height: 100vh;
+        overflow-x: hidden;
+        transition: all 0.3s ease;
+      }
+
+      /* Fondo animado sutil */
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: 
+          radial-gradient(circle at 25% 25%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 75% 75%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+        z-index: -1;
+        animation: backgroundFloat 15s ease-in-out infinite;
+      }
+
+      @keyframes backgroundFloat {
+        0%, 100% { 
+          transform: translateY(0px) scale(1);
+          opacity: 0.3;
+        }
+        50% { 
+          transform: translateY(-10px) scale(1.05);
+          opacity: 0.6;
+        }
+      }
+
+      /* Header moderno */
+      header {
+        background: var(--glass-bg);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid var(--glass-border);
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--indigo);
+        transition: all 0.3s ease;
+        box-shadow: var(--shadow-md);
+      }
+
+      .logo img:hover {
+        transform: scale(1.1);
+        border-color: var(--pink);
+        box-shadow: var(--shadow-colored);
+      }
+
+      .nav-container {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 1.5rem;
+        align-items: center;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--text-primary);
+        font-weight: 500;
+        padding: 0.75rem 1.5rem;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      nav a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: var(--secondary-gradient);
+        transition: left 0.3s ease;
+        z-index: -1;
+      }
+
+      nav a:hover::before,
+      nav a.active::before {
+        left: 0;
+      }
+
+      nav a:hover,
+      nav a.active {
+        color: var(--text-light);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .theme-toggle {
+        background: var(--glass-bg);
+        border: 2px solid var(--indigo);
+        color: var(--text-primary);
+        padding: 0.75rem;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .theme-toggle:hover {
+        transform: scale(1.1) rotate(15deg);
+        background: var(--indigo);
+        color: var(--text-light);
+        box-shadow: var(--shadow-colored);
+      }
+
+      /* Hero section elegante */
+      .hero {
+        background: var(--sunset-gradient);
+        padding: 5rem 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.3;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: var(--text-light);
+        margin-bottom: 1.5rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        animation: fadeInUp 1s ease-out;
+      }
+
+      .hero p {
+        font-size: 1.3rem;
+        color: var(--text-light);
+        margin-bottom: 2rem;
+        opacity: 0.95;
+        animation: fadeInUp 1s ease-out 0.2s both;
+      }
+
+      /* Carrusel de imágenes */
+      .carousel-section {
+        padding: 4rem 0;
+        background: var(--bg-secondary);
+      }
+
+      .carousel-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .carousel-title {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .carousel-title h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        background: var(--accent-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1rem;
+      }
+
+      .carousel-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+        box-shadow: var(--shadow-2xl);
+        background: var(--bg-secondary);
+        min-height: 400px;
+      }
+
+      .carousel {
+        display: flex;
+        transition: transform 0.5s ease;
+        width: 400%; /* 4 slides × 100% */
+      }
+
+      .carousel-slide {
+        min-width: 25%; /* 100% / 4 slides */
+        width: 25%;
+        position: relative;
+        flex-shrink: 0;
+      }
+
+      .carousel-slide img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .carousel-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+        color: var(--text-light);
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .carousel-overlay h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+
+      .carousel-controls {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: var(--glass-bg);
+        backdrop-filter: blur(10px);
+        border: none;
+        color: var(--text-light);
+        padding: 1rem;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .carousel-controls:hover {
+        background: var(--indigo);
+        transform: translateY(-50%) scale(1.1);
+      }
+
+      .carousel-prev {
+        left: 1rem;
+      }
+
+      .carousel-next {
+        right: 1rem;
+      }
+
+      .carousel-indicators {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 1.5rem;
+      }
+
+      .carousel-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--text-muted);
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .carousel-dot.active {
+        background: var(--indigo);
+        transform: scale(1.2);
+      }
+
+      /* Sección de postres moderna */
+      .postres-section {
+        padding: 5rem 0;
+        background: var(--bg-primary);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 4rem;
+      }
+
+      .section-header h2 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        background: var(--warm-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1rem;
+      }
+
+      .section-header p {
+        font-size: 1.1rem;
+        color: var(--text-secondary);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .postres-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+      }
+
+      .postre-card {
+        background: var(--bg-card);
+        backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border);
+        border-radius: 24px;
+        padding: 1.5rem;
+        text-align: center;
+        transition: all 0.4s ease;
+        box-shadow: var(--shadow-lg);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .postre-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--cool-gradient);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        z-index: -1;
+      }
+
+      .postre-card:hover::before {
+        opacity: 0.1;
+      }
+
+      .postre-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-2xl);
+        border-color: var(--indigo);
+      }
+
+      .postre-image {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 16px;
+        margin-bottom: 1.5rem;
+        transition: all 0.4s ease;
+      }
+
+      .postre-card:hover .postre-image {
+        transform: scale(1.05);
+      }
+
+      .postre-card h3 {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin-bottom: 0.5rem;
+      }
+
+      .postre-description {
+        color: var(--text-secondary);
+        margin-bottom: 1rem;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .postre-price {
+        font-size: 1.2rem;
+        font-weight: 700;
+        background: var(--forest-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1.5rem;
+      }
+
+      .order-btn {
+        background: var(--secondary-gradient);
+        color: var(--text-light);
+        border: none;
+        padding: 0.75rem 2rem;
+        border-radius: 50px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: var(--shadow-md);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .order-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        transition: left 0.6s;
+      }
+
+      .order-btn:hover::before {
+        left: 100%;
+      }
+
+      .order-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-xl);
+      }
+
+      /* Footer moderno */
+      footer {
+        background: var(--ocean-gradient);
+        padding: 3rem 0 2rem;
+        text-align: center;
+        color: var(--text-light);
+      }
+
+      .social-media {
+        margin-bottom: 2rem;
+      }
+
+      .social-media ul {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        list-style: none;
+      }
+
+      .social-media a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--glass-border);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+      }
+
+      .social-media a:hover {
+        transform: translateY(-3px) scale(1.1);
+        background: var(--text-light);
+      }
+
+      .social-media img {
+        width: 24px;
+        height: 24px;
+        filter: brightness(0) invert(1);
+        transition: filter 0.3s ease;
+      }
+
+      .social-media a:hover img {
+        filter: none;
+      }
+
+      footer p {
+        opacity: 0.9;
+        font-size: 0.9rem;
+      }
+
+      .go-top-btn {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        background: var(--indigo);
+        color: var(--text-light);
+        border: none;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: var(--shadow-lg);
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .go-top-btn.visible {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .go-top-btn:hover {
+        transform: translateY(-3px) scale(1.1);
+        box-shadow: var(--shadow-xl);
+      }
+
+      /* Modo oscuro */
+      .dark-mode {
+        --text-primary: #f9fafb;
+        --text-secondary: #d1d5db;
+        --bg-primary: #111827;
+        --bg-secondary: #1f2937;
+        --bg-card: rgba(31, 41, 55, 0.9);
+        --glass-bg: rgba(31, 41, 55, 0.8);
+      }
+
+      .dark-mode body {
+        background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .postres-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .nav-container {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        nav ul {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .carousel-slide img {
+          height: 300px;
+        }
+      }
+
+      /* Animaciones */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .postre-card {
+        animation: fadeInUp 0.6s ease-out;
+      }
+
+      .postre-card:nth-child(1) { animation-delay: 0.1s; }
+      .postre-card:nth-child(2) { animation-delay: 0.2s; }
+      .postre-card:nth-child(3) { animation-delay: 0.3s; }
+      .postre-card:nth-child(4) { animation-delay: 0.4s; }
+      .postre-card:nth-child(5) { animation-delay: 0.5s; }
+      .postre-card:nth-child(6) { animation-delay: 0.6s; }
+    </style>
+
+    <script>
+      // Funcionalidad del carrusel
+      let currentSlide = 0;
+      const slides = [
+        { image: 'imagenes/paydelimon.jpg', title: 'Pay de Limón Artesanal', description: 'Cremoso y refrescante' },
+        { image: 'imagenes/fresasconcrema.jpg', title: 'Fresas con Crema', description: 'Frescura natural' },
+        { image: 'imagenes/carlotalimon.jpg', title: 'Carlota de Limón', description: 'Tradición mexicana' },
+        { image: 'imagenes/logo.jpg', title: 'Especialidades del Chef', description: 'Más delicias por descubrir' }
+      ];
+
+      function initCarousel() {
+        const dots = document.querySelectorAll('.carousel-dot');
+        
+        // Agregar event listeners a los indicadores
+        dots.forEach((dot, index) => {
+          dot.addEventListener('click', () => goToSlide(index));
+        });
+
+        console.log('Carrusel inicializado con', dots.length, 'slides');
+      }
+
+      function goToSlide(index) {
+        const totalSlides = 4; // Número fijo de slides
+        currentSlide = index;
+        const carousel = document.querySelector('.carousel');
+        const dots = document.querySelectorAll('.carousel-dot');
+        
+        if (carousel) {
+          carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+        
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === currentSlide);
+        });
+      }
+
+      function nextSlide() {
+        const totalSlides = 4;
+        currentSlide = (currentSlide + 1) % totalSlides;
+        goToSlide(currentSlide);
+      }
+
+      function prevSlide() {
+        const totalSlides = 4;
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        goToSlide(currentSlide);
+      }
+
+      // Auto-play del carrusel
+      function startAutoPlay() {
+        setInterval(nextSlide, 5000);
+      }
+
+      // Funciones principales
+      function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+          "darkMode",
+          document.body.classList.contains("dark-mode")
+        );
+      }
+
+      function scrollToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+
+      function orderDessert(dessertName) {
+        alert(`¡Excelente elección! 🍰\n\n${dessertName} será preparado con amor y los mejores ingredientes.\n\n¡Gracias por elegirnos! ✨`);
+      }
+
+      // Inicialización
+      document.addEventListener('DOMContentLoaded', function () {
+        console.log('DOM cargado, inicializando...');
+        
+        // Modo oscuro
+        if (localStorage.getItem("darkMode") === "true") {
+          document.body.classList.add("dark-mode");
+        }
+        
+        // Botón ir arriba
+        window.addEventListener('scroll', function() {
+          const goTopBtn = document.getElementById('goTopBtn');
+          if (goTopBtn) {
+            if (window.scrollY > 300) {
+              goTopBtn.classList.add('visible');
+            } else {
+              goTopBtn.classList.remove('visible');
+            }
+          }
+        });
+
+        // Inicializar carrusel
+        initCarousel();
+        
+        // Event listeners para controles del carrusel
+        const prevBtn = document.querySelector('.carousel-prev');
+        const nextBtn = document.querySelector('.carousel-next');
+        
+        if (prevBtn && nextBtn) {
+          prevBtn.addEventListener('click', prevSlide);
+          nextBtn.addEventListener('click', nextSlide);
+          console.log('Controles del carrusel configurados');
+        }
+        
+        // Iniciar auto-play
+        startAutoPlay();
+      });
+    </script>
+  </head>
+  <body>
+    <!-- 🎨 NUEVA PALETA MODERNA Y ELEGANTE - UX/UI RENOVADO 🎨 -->
+    
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+        <div class="logo">
+          <img
+            src="imagenes/logo.jpg"
+            alt="Logo El sazón de Juanita"
+            loading="lazy"
+          />
+        </div>
+        <div class="nav-container">
+          <nav>
+            <ul>
+              <li><a href="index.html">🏠 Inicio</a></li>
+              <li><a href="menu.html">🍽️ Menú</a></li>
+              <li>
+                <a href="postres.html" class="active" aria-current="page">🍰 Postres</a>
+              </li>
+              <li><a href="contacto.html">📞 Contacto</a></li>
+            </ul>
+          </nav>
+          <button
+            class="theme-toggle"
+            onclick="toggleDarkMode()"
+            aria-label="Cambiar tema"
+            title="Cambiar tema claro/oscuro"
+          >
+            🌙
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>🍰 Postres Artesanales</h1>
+        <p>Endulza tu día con nuestras creaciones únicas, preparadas con amor y los mejores ingredientes</p>
+      </div>
+    </section>
+
+    <!-- Carrusel de Imágenes -->
+    <section class="carousel-section">
+      <div class="carousel-container">
+        <div class="carousel-title">
+          <h2>Galería de Delicias</h2>
+          <p>Descubre la belleza de nuestros postres artesanales</p>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="carousel">
+            <div class="carousel-slide">
+              <img src="imagenes/paydelimon.jpg" alt="Pay de Limón Artesanal" loading="lazy" onerror="this.src='imagenes/logo.jpg'">
+              <div class="carousel-overlay">
+                <h3>Pay de Limón Artesanal</h3>
+                <p>Cremoso y refrescante</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="imagenes/fresasconcrema.jpg" alt="Fresas con Crema" loading="lazy" onerror="this.src='imagenes/logo.jpg'">
+              <div class="carousel-overlay">
+                <h3>Fresas con Crema</h3>
+                <p>Frescura natural</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="imagenes/carlotalimon.jpg" alt="Carlota de Limón" loading="lazy" onerror="this.src='imagenes/logo.jpg'">
+              <div class="carousel-overlay">
+                <h3>Carlota de Limón</h3>
+                <p>Tradición mexicana</p>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="imagenes/logo.jpg" alt="Especialidades del Chef" loading="lazy">
+              <div class="carousel-overlay">
+                <h3>Especialidades del Chef</h3>
+                <p>Más delicias por descubrir</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-controls carousel-prev" aria-label="Anterior">‹</button>
+          <button class="carousel-controls carousel-next" aria-label="Siguiente">›</button>
+        </div>
+        <div class="carousel-indicators">
+          <div class="carousel-dot active"></div>
+          <div class="carousel-dot"></div>
+          <div class="carousel-dot"></div>
+          <div class="carousel-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Postres Section -->
+    <main>
+      <section class="postres-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Nuestros Postres Especiales</h2>
+            <p>Cada postre es una obra de arte culinaria, preparada con ingredientes frescos y técnicas tradicionales</p>
+          </div>
+          
+          <div class="postres-grid" role="list">
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/paydelimon.jpg"
+                alt="Pay de Limón casero"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🍋 Pay de Limón</h3>
+              <p class="postre-description">
+                Delicioso pay casero con relleno cremoso de limón fresco y base crujiente de galleta. 
+                Un equilibrio perfecto entre lo dulce y lo ácido que despertará todos tus sentidos.
+              </p>
+              <div class="postre-price">$55 MXN la rebanada</div>
+              <button class="order-btn" onclick="orderDessert('Pay de Limón')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/fresasconcrema.jpg"
+                alt="Fresas con crema frescas"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🍓 Fresas con Crema</h3>
+              <p class="postre-description">
+                Fresas frescas de temporada seleccionadas cuidadosamente, bañadas en crema batida artesanal. 
+                La combinación perfecta de frescura natural y cremosidad irresistible.
+              </p>
+              <div class="postre-price">$40 MXN la porción</div>
+              <button class="order-btn" onclick="orderDessert('Fresas con Crema')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/carlotalimon.jpg"
+                alt="Carlota de limón artesanal"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🍋 Carlota de Limón</h3>
+              <p class="postre-description">
+                Postre tradicional mexicano con capas perfectas de galletas María y crema de limón natural. 
+                Un clásico que nunca pasa de moda, preparado con la receta familiar de la abuela.
+              </p>
+              <div class="postre-price">$35 MXN la porción</div>
+              <button class="order-btn" onclick="orderDessert('Carlota de Limón')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Flan casero tradicional"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🍮 Flan Casero</h3>
+              <p class="postre-description">
+                Flan tradicional con caramelo dorado perfecto, preparado con leche fresca y vainilla natural. 
+                Suave, cremoso y lleno de sabor auténtico que te transportará a la infancia.
+              </p>
+              <div class="postre-price">$45 MXN la porción</div>
+              <button class="order-btn" onclick="orderDessert('Flan Casero')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Tres leches esponjoso"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🥛 Tres Leches</h3>
+              <p class="postre-description">
+                Esponjoso bizcocho empapado en la mezcla perfecta de tres tipos de leche y coronado con crema batida. 
+                Un postre que literalmente se derrite en tu boca con cada bocado.
+              </p>
+              <div class="postre-price">$50 MXN la rebanada</div>
+              <button class="order-btn" onclick="orderDessert('Tres Leches')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Gelatina de mosaico colorida"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🌈 Gelatina Mosaico</h3>
+              <p class="postre-description">
+                Colorida gelatina artesanal con cubitos de diferentes sabores naturales en base cremosa de leche condensada. 
+                Divertida, refrescante y deliciosa para toda la familia.
+              </p>
+              <div class="postre-price">$30 MXN la porción</div>
+              <button class="order-btn" onclick="orderDessert('Gelatina Mosaico')">
+                ✨ Ordenar Ahora
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="social-media">
+          <ul>
+            <li>
+              <a href="https://facebook.com" aria-label="Facebook" target="_blank">
+                <img src="imagenes/facebook.png" alt="Facebook" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" aria-label="Instagram" target="_blank">
+                <img src="imagenes/instagram.png" alt="Instagram" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com" aria-label="Twitter" target="_blank">
+                <img src="imagenes/gorjeo.png" alt="Twitter" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com" aria-label="Tiktok" target="_blank">
+                <img src="imagenes/redes-sociales.png" alt="Tiktok" loading="lazy" />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <p>&copy; 2025 El sazón de Juanita. Todos los derechos reservados. Hecho con 💖</p>
+      </div>
+    </footer>
+
+    <!-- Botón ir arriba -->
+    <button id="goTopBtn" class="go-top-btn" onclick="scrollToTop()" aria-label="Ir arriba" title="Ir arriba">
+      ⬆️
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

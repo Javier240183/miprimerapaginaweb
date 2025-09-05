@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="16x16" href="imagenes/logo.jpg" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#a1cdee" />
+    <title>El sazón de Juanita</title>
+    <meta
+      name="description"
+      content="Donde el Sabor es inigualable. ¡Visítanos en Forum Buenavista!"
+    />
+    <!-- Open Graph -->
+    <meta property="og:title" content="El sazón de Juanita" />
+    <meta
+      property="og:description"
+      content="Donde el Sabor es inigualable. ¡Visítanos en Forum Buenavista!"
+    />
+    <meta property="og:image" content="imagenes/logo.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tusitio.com/" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="El sazón de Juanita" />
+    <meta
+      name="twitter:description"
+      content="Donde el Sabor es inigualable. ¡Visítanos en Forum Buenavista!"
+    />
+    <meta name="twitter:image" content="imagenes/logo.jpg" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <img
+          src="imagenes/logo.jpg"
+          alt="Logo El sazón de Juanita"
+          loading="lazy"
+        />
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html" class="active" aria-current="page">Inicio</a>
+          </li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="postres.html">Postres</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <button
+          onclick="toggleDarkMode()"
+          aria-label="Cambiar modo oscuro"
+          style="margin-left: 1rem"
+        >
+          🌙
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+      <section class="hero" role="banner">
+        <div class="hero-content">
+          <h1>El sazón de Juanita</h1>
+          <p class="hero-subtitle">Donde el sabor es inigualable</p>
+          <div class="hero-features" role="list">
+            <article class="feature" role="listitem">
+              <span class="feature-icon" aria-hidden="true">🌮</span>
+              <h3>Auténtico sabor mexicano</h3>
+              <p>
+                Recetas tradicionales transmitidas de generación en generación
+              </p>
+            </article>
+            <article class="feature" role="listitem">
+              <span class="feature-icon" aria-hidden="true">⭐</span>
+              <h3>Ingredientes frescos</h3>
+              <p>Seleccionamos los mejores ingredientes todos los días</p>
+            </article>
+            <article class="feature" role="listitem">
+              <span class="feature-icon" aria-hidden="true">❤️</span>
+              <h3>Hecho con amor</h3>
+              <p>Cada platillo preparado con dedicación y cariño</p>
+            </article>
+          </div>
+          <div class="hero-buttons">
+            <a
+              href="menu.html"
+              class="btn-primary pulse-animation"
+              aria-label="Ver menú de platillos"
+              >🍽️ Descubre nuestros platillos</a
+            >
+            <a
+              href="contacto.html"
+              class="btn-secondary"
+              aria-label="Ver ubicación y contacto"
+              >📍 ¿Dónde estamos?</a
+            >
+          </div>
+          <address class="hero-info">
+            <p class="hero-hours">
+              <span aria-hidden="true">🕒</span> Abierto de Lunes a Domingo •
+              8:00 AM - 10:00 PM
+            </p>
+            <p class="hero-location">
+              <span aria-hidden="true">📍</span> Calle Temazcalli 434, Col.
+              Plateros, Chimalhuacán
+            </p>
+          </address>
+        </div>
+      </section>
+
+      <!-- Carrusel de Imágenes -->
+      <div class="carousel-container" aria-label="Carrusel de imágenes destacadas">
+        <button class="carousel-button prev" aria-label="Anterior">&#10094;</button>
+        <div class="carousel-slide">
+          <img src="imagenes/Gringas.jpg" alt="Gringas" loading="lazy">
+          <img src="imagenes/pambazos.jpg" alt="Pambazos" loading="lazy">
+          <img src="imagenes/Quesadillas.jpg" alt="Quesadillas" loading="lazy">
+          <img src="imagenes/sopes.jpg" alt="Sopes" loading="lazy">
+          <img src="imagenes/Tacos de suadero.jpg" alt="Tacos de suadero" loading="lazy">
+          <img src="imagenes/arroz.jpg" alt="Arroz" loading="lazy">
+          <img src="imagenes/fresasconcrema.jpg" alt="Fresas con crema" loading="lazy">
+          <img src="imagenes/Jugodelvalle.jpg" alt="Jugo del Valle" loading="lazy">
+          <img src="imagenes/paydelimon.jpg" alt="Pay de Limón" loading="lazy">
+          <img src="imagenes/carlotadelimon.jpeg" alt="Carlota de Limón" loading="lazy">
+        </div>
+        <button class="carousel-button next" aria-label="Siguiente">&#10095;</button>
+        <div class="carousel-indicators">
+          <span class="indicator active" tabindex="0" aria-label="Imagen 1"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 2"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 3"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 4"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 5"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 6"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 7"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 8"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 9"></span>
+          <span class="indicator" tabindex="0" aria-label="Imagen 10"></span>
+        </div>
+      </div>
+      <!-- Fin Carrusel -->
+
+      <!-- Sección Platillos Destacados -->
+      <section class="featured-dishes">
+        <div class="container">
+          <h2>Nuestros Platillos Más Populares</h2>
+          <p class="section-subtitle">Los favoritos de nuestros clientes</p>
+          <div class="dishes-grid">
+            <article class="dish-card">
+              <div class="dish-image">
+                <img src="imagenes/pambazos.jpg" alt="Pambazos deliciosos" loading="lazy">
+                <div class="dish-overlay">
+                  <span class="dish-price">$20</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <h3>Pambazos</h3>
+                <p>Tradicionales pambazos con papas y chorizo, bañados en salsa roja</p>
+                <div class="dish-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                  <span class="rating-text">4.9/5</span>
+                </div>
+              </div>
+            </article>
+            
+            <article class="dish-card">
+              <div class="dish-image">
+                <img src="imagenes/Quesadillas.jpg" alt="Quesadillas caseras" loading="lazy">
+                <div class="dish-overlay">
+                  <span class="dish-price">$25</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <h3>Quesadillas</h3>
+                <p>Quesadillas hechas a mano con queso fresco y tu guisado favorito</p>
+                <div class="dish-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                  <span class="rating-text">4.8/5</span>
+                </div>
+              </div>
+            </article>
+            
+            <article class="dish-card">
+              <div class="dish-image">
+                <img src="imagenes/Tacos de suadero.jpg" alt="Tacos de suadero" loading="lazy">
+                <div class="dish-overlay">
+                  <span class="dish-price">$15</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <h3>Tacos de Suadero</h3>
+                <p>Suadero doradito con cebolla, cilantro y salsa verde</p>
+                <div class="dish-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                  <span class="rating-text">4.9/5</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="section-cta">
+            <a href="menu.html" class="btn-primary">Ver Menú Completo</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Sobre Nosotros -->
+      <section class="about-us">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-text">
+              <h2>Nuestra Historia</h2>
+              <p class="about-intro">Desde hace más de 15 años, El sazón de Juanita ha sido el hogar de la auténtica comida mexicana en Chimalhuacán.</p>
+              <div class="about-features">
+                <div class="about-feature">
+                  <span class="about-icon">👩‍🍳</span>
+                  <div>
+                    <h4>Recetas Familiares</h4>
+                    <p>Cada platillo lleva el toque especial de las recetas de la abuela Juanita</p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <span class="about-icon">🌱</span>
+                  <div>
+                    <h4>Ingredientes Locales</h4>
+                    <p>Trabajamos con proveedores locales para garantizar frescura y calidad</p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <span class="about-icon">🏆</span>
+                  <div>
+                    <h4>Reconocimiento</h4>
+                    <p>Premiados como el mejor restaurante de comida mexicana de la zona</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-image">
+              <div class="image-placeholder about-placeholder">
+                <div class="placeholder-content">
+                  <span class="placeholder-icon">🏪</span>
+                  <h3>El sazón de Juanita</h3>
+                  <p class="placeholder-description">Tu restaurante de confianza desde 2008</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Testimonios -->
+      <section class="testimonials">
+        <div class="container">
+          <h2>Lo que dicen nuestros clientes</h2>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-content">
+                <p>"Los mejores tacos de la zona. El sabor es increíble y los precios muy accesibles. ¡Totalmente recomendado!"</p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-info">
+                  <h4>María González</h4>
+                  <span class="author-role">Cliente frecuente</span>
+                </div>
+                <div class="testimonial-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                </div>
+              </div>
+            </article>
+            
+            <article class="testimonial-card">
+              <div class="testimonial-content">
+                <p>"La atención es excelente y la comida siempre está fresca. Es nuestro lugar favorito para comer en familia."</p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-info">
+                  <h4>Carlos Ramírez</h4>
+                  <span class="author-role">Cliente desde 2015</span>
+                </div>
+                <div class="testimonial-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                </div>
+              </div>
+            </article>
+            
+            <article class="testimonial-card">
+              <div class="testimonial-content">
+                <p>"Las quesadillas están buenísimas y los postres son el complemento perfecto. ¡No pueden faltar!"</p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-info">
+                  <h4>Ana Martínez</h4>
+                  <span class="author-role">Amante de los postres</span>
+                </div>
+                <div class="testimonial-rating">
+                  <span class="stars">⭐⭐⭐⭐⭐</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Call to Action -->
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-content">
+            <h2>¿Listo para probar nuestro sazón?</h2>
+            <p>Ven y disfruta de la auténtica comida mexicana que tanto te gusta</p>
+            <div class="cta-buttons">
+              <a href="menu.html" class="btn-primary">Ver Menú</a>
+              <a href="contacto.html" class="btn-secondary">Cómo llegar</a>
+            </div>
+            <div class="cta-info">
+              <div class="cta-item">
+                <span class="cta-icon">📞</span>
+                <span>Pedidos: (55) 1234-5678</span>
+              </div>
+              <div class="cta-item">
+                <span class="cta-icon">🚗</span>
+                <span>Servicio a domicilio disponible</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer mejorado -->
+    <footer>
+      <div class="social-media">
+        <ul>
+          <li>
+            <a href="https://facebook.com" aria-label="Facebook" target="_blank"
+              ><img src="imagenes/facebook.png" alt="Facebook" loading="lazy"
+            /></a>
+          </li>
+          <li>
+            <a
+              href="https://instagram.com"
+              aria-label="Instagram"
+              target="_blank"
+              ><img src="imagenes/instagram.png" alt="Instagram" loading="lazy"
+            /></a>
+          </li>
+          <li>
+            <a href="https://twitter.com" aria-label="Twitter" target="_blank"
+              ><img src="imagenes/gorjeo.png" alt="Twitter" loading="lazy"
+            /></a>
+          </li>
+          <li>
+            <a href="https://tiktok.com" aria-label="Tiktok" target="_blank"
+              ><img
+                src="imagenes/redes-sociales.png"
+                alt="Tiktok"
+                loading="lazy"
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <p>&copy; 2025 El sazón de Juanita. Todos los derechos reservados.</p>
+      <button id="goTopBtn" aria-label="Ir arriba" title="Ir arriba">⬆️</button>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Carrusel funcional
+      document.addEventListener('DOMContentLoaded', function() {
+        const carouselSlide = document.querySelector('.carousel-slide');
+        const carouselImages = document.querySelectorAll('.carousel-slide img');
+        const prevBtn = document.querySelector('.carousel-button.prev');
+        const nextBtn = document.querySelector('.carousel-button.next');
+        const indicators = document.querySelectorAll('.indicator');
+        let counter = 0;
+        function updateCarousel() {
+          carouselSlide.style.transform = `translateX(${-counter * 100}%)`;
+          indicators.forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === counter);
+          });
+        }
+        nextBtn.addEventListener('click', () => {
+          counter = (counter + 1) % carouselImages.length;
+          updateCarousel();
+        });
+        prevBtn.addEventListener('click', () => {
+          counter = (counter - 1 + carouselImages.length) % carouselImages.length;
+          updateCarousel();
+        });
+        indicators.forEach((dot, idx) => {
+          dot.addEventListener('click', () => {
+            counter = idx;
+            updateCarousel();
+          });
+          dot.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              counter = idx;
+              updateCarousel();
+            }
+          });
+        });
+        // Swipe para móvil
+        let startX = 0;
+        carouselSlide.addEventListener('touchstart', (e) => {
+          startX = e.touches[0].clientX;
+        });
+        carouselSlide.addEventListener('touchend', (e) => {
+          let endX = e.changedTouches[0].clientX;
+          if (endX < startX - 30) nextBtn.click();
+          if (endX > startX + 30) prevBtn.click();
+        });
+        updateCarousel();
+      });
+      </script>
+  </body>
+</html>

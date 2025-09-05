@@ -1,0 +1,20 @@
+{
+  "name": "El sazón de Juanita",
+  "short_name": "Juanita",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#a1cdee",
+  "theme_color": "#a1cdee",
+  "icons": [
+    {
+      "src": "imagenes/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "imagenes/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

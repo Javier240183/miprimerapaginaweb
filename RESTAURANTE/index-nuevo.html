@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>🎉 NUEVA VERSIÓN - El sazón de Juanita</title>
+    <style>
+        /* Forzar actualización visual */
+        .version-indicator {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: linear-gradient(135deg, #ff4757 0%, #ff6348 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            z-index: 9999;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+            box-shadow: 0 8px 25px rgba(255, 71, 87, 0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="version-indicator">🎨 COLORES MEJORADOS 🎨</div>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo El sazón de Juanita" loading="lazy">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="postres.html">Postres</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button onclick="toggleDarkMode()" aria-label="Cambiar modo oscuro" style="margin-left:1rem;">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" role="banner">
+            <div class="hero-content">
+                <h1>El sazón de Juanita</h1>
+                <p class="hero-subtitle">Donde el sabor es inigualable</p>
+                <div class="hero-features" role="list">
+                    <article class="feature" role="listitem">
+                        <span class="feature-icon" aria-hidden="true">🌮</span>
+                        <h3>Auténtico sabor mexicano</h3>
+                        <p>Recetas tradicionales transmitidas de generación en generación</p>
+                    </article>
+                    <article class="feature" role="listitem">
+                        <span class="feature-icon" aria-hidden="true">⭐</span>
+                        <h3>Ingredientes frescos</h3>
+                        <p>Seleccionamos los mejores ingredientes todos los días</p>
+                    </article>
+                    <article class="feature" role="listitem">
+                        <span class="feature-icon" aria-hidden="true">❤️</span>
+                        <h3>Hecho con amor</h3>
+                        <p>Cada platillo preparado con dedicación y cariño</p>
+                    </article>
+                </div>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn-primary pulse-animation" aria-label="Ver menú de platillos">🍽️ Descubre nuestros platillos</a>
+                    <a href="contacto.html" class="btn-secondary" aria-label="Ver ubicación y contacto">📍 ¿Dónde estamos?</a>
+                </div>
+                <address class="hero-info">
+                    <p class="hero-hours"><span aria-hidden="true">🕒</span> Abierto de Lunes a Domingo • 8:00 AM - 10:00 PM</p>
+                    <p class="hero-location"><span aria-hidden="true">📍</span> Calle Temazcalli 434, Col. Plateros, Chimalhuacán</p>
+                </address>
+            </div>
+        </section>
+
+        <!-- Sección Platillos Destacados -->
+        <section class="featured-dishes">
+            <div class="container">
+                <h2>🍽️ Nuestros Platillos Más Populares</h2>
+                <p class="section-subtitle">Los favoritos de nuestros clientes</p>
+                <div class="dishes-grid">
+                    <article class="dish-card">
+                        <div class="dish-image">
+                            <img src="imagenes/pambazos.jpg" alt="Pambazos deliciosos" loading="lazy">
+                            <div class="dish-overlay">
+                                <span class="dish-price">$20</span>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <h3>Pambazos</h3>
+                            <p>Tradicionales pambazos con papas y chorizo, bañados en salsa roja</p>
+                            <div class="dish-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.9/5</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="dish-card">
+                        <div class="dish-image">
+                            <img src="imagenes/Quesadillas.jpg" alt="Quesadillas caseras" loading="lazy">
+                            <div class="dish-overlay">
+                                <span class="dish-price">$25</span>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <h3>Quesadillas</h3>
+                            <p>Quesadillas hechas a mano con queso fresco y tu guisado favorito</p>
+                            <div class="dish-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.8/5</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="dish-card">
+                        <div class="dish-image">
+                            <img src="imagenes/Tacos de suadero.jpg" alt="Tacos de suadero" loading="lazy">
+                            <div class="dish-overlay">
+                                <span class="dish-price">$15</span>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <h3>Tacos de Suadero</h3>
+                            <p>Suadero doradito con cebolla, cilantro y salsa verde</p>
+                            <div class="dish-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.9/5</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="section-cta">
+                    <a href="menu.html" class="btn-primary">Ver Menú Completo</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Testimonios -->
+        <section class="testimonials">
+            <div class="container">
+                <h2>💬 Lo que dicen nuestros clientes</h2>
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Los mejores tacos de la zona. El sabor es increíble y los precios muy accesibles. ¡Totalmente recomendado!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>María González</h4>
+                                <span class="author-role">Cliente frecuente</span>
+                            </div>
+                            <div class="testimonial-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"La atención es excelente y la comida siempre está fresca. Es nuestro lugar favorito para comer en familia."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Carlos Ramírez</h4>
+                                <span class="author-role">Cliente desde 2015</span>
+                            </div>
+                            <div class="testimonial-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Las quesadillas están buenísimas y los postres son el complemento perfecto. ¡No pueden faltar!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Ana Martínez</h4>
+                                <span class="author-role">Amante de los postres</span>
+                            </div>
+                            <div class="testimonial-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Call to Action -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>🚀 ¿Listo para probar nuestro sazón?</h2>
+                    <p>Ven y disfruta de la auténtica comida mexicana que tanto te gusta</p>
+                    <div class="cta-buttons">
+                        <a href="menu.html" class="btn-primary">Ver Menú</a>
+                        <a href="contacto.html" class="btn-secondary">Cómo llegar</a>
+                    </div>
+                    <div class="cta-info">
+                        <div class="cta-item">
+                            <span class="cta-icon">📞</span>
+                            <span>Pedidos: (55) 1234-5678</span>
+                        </div>
+                        <div class="cta-item">
+                            <span class="cta-icon">🚗</span>
+                            <span>Servicio a domicilio disponible</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-media">
+            <ul>
+                <li><a href="https://facebook.com" aria-label="Facebook" target="_blank"><img src="imagenes/facebook.png" alt="Facebook" loading="lazy"></a></li>
+                <li><a href="https://instagram.com" aria-label="Instagram" target="_blank"><img src="imagenes/instagram.png" alt="Instagram" loading="lazy"></a></li>
+                <li><a href="https://twitter.com" aria-label="Twitter" target="_blank"><img src="imagenes/gorjeo.png" alt="Twitter" loading="lazy"></a></li>
+                <li><a href="https://tiktok.com" aria-label="Tiktok" target="_blank"><img src="imagenes/redes-sociales.png" alt="Tiktok" loading="lazy"></a></li>
+            </ul>
+        </div>
+        <p>&copy; 2025 El sazón de Juanita. Todos los derechos reservados.</p>
+        <button id="goTopBtn" aria-label="Ir arriba" title="Ir arriba">⬆️</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

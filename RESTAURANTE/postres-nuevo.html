@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="imagenes/logo.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="16x16" href="imagenes/logo.jpg" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#ff6b6b" />
+    <title>🍰 Postres Deliciosos | El sazón de Juanita</title>
+    <meta
+      name="description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <!-- Open Graph -->
+    <meta property="og:title" content="🍰 Postres Deliciosos | El sazón de Juanita" />
+    <meta
+      property="og:description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <meta property="og:image" content="imagenes/logo.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tusitio.com/postres.html" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="🍰 Postres Deliciosos | El sazón de Juanita" />
+    <meta
+      name="twitter:description"
+      content="Descubre los postres más deliciosos de El sazón de Juanita. Pay de limón, fresas con crema y más dulces tentaciones."
+    />
+    <meta name="twitter:image" content="imagenes/logo.jpg" />
+    
+    <style>
+      /* 🚀 NUEVA PALETA DE COLORES ULTRA MODERNA 🚀 */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        /* Paleta de colores moderna - Tema Cyberpunk Elegante */
+        --primary-gradient: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+        --secondary-gradient: linear-gradient(135deg, #e94560 0%, #f38ba8 50%, #fab387 100%);
+        --accent-gradient: linear-gradient(135deg, #89b4fa 0%, #cba6f7 50%, #f5c2e7 100%);
+        --neon-gradient: linear-gradient(135deg, #00d4aa 0%, #00a8ff 50%, #9c88ff 100%);
+        --warm-gradient: linear-gradient(135deg, #ff6b6b 0%, #feca57 50%, #48dbfb 100%);
+        --dark-gradient: linear-gradient(135deg, #1e1e2e 0%, #313244 100%);
+        
+        /* Colores neón */
+        --neon-pink: #ff007f;
+        --neon-blue: #00d4ff;
+        --neon-green: #39ff14;
+        --neon-purple: #bf00ff;
+        --neon-orange: #ff4500;
+        
+        /* Colores de texto */
+        --text-primary: #cdd6f4;
+        --text-secondary: #a6adc8;
+        --text-light: #ffffff;
+        --text-dark: #11111b;
+        --text-accent: #f38ba8;
+        
+        /* Sombras neón */
+        --shadow-neon-pink: 0 0 20px rgba(255, 0, 127, 0.5), 0 0 40px rgba(255, 0, 127, 0.3);
+        --shadow-neon-blue: 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(0, 212, 255, 0.3);
+        --shadow-neon-green: 0 0 20px rgba(57, 255, 20, 0.5), 0 0 40px rgba(57, 255, 20, 0.3);
+        --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.3);
+        --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.4);
+        --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.2);
+        
+        /* Glassmorphism oscuro */
+        --glass-bg: rgba(30, 30, 46, 0.7);
+        --glass-border: rgba(205, 214, 244, 0.2);
+        --glass-light: rgba(255, 255, 255, 0.1);
+      }
+
+      body {
+        font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.6;
+        color: var(--text-primary);
+        background: var(--primary-gradient);
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      /* Fondo animado con partículas */
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: 
+          radial-gradient(circle at 20% 80%, rgba(255, 0, 127, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 80% 20%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 40% 40%, rgba(57, 255, 20, 0.05) 0%, transparent 50%);
+        z-index: -1;
+        animation: particleFloat 20s ease-in-out infinite;
+      }
+
+      @keyframes particleFloat {
+        0%, 100% { 
+          transform: translateY(0px) rotate(0deg);
+          opacity: 0.3;
+        }
+        50% { 
+          transform: translateY(-20px) rotate(180deg);
+          opacity: 0.6;
+        }
+      }
+
+      /* Header futurista */
+      header {
+        background: var(--glass-bg);
+        backdrop-filter: blur(25px);
+        border-bottom: 2px solid var(--neon-blue);
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: var(--shadow-neon-blue);
+        border-image: linear-gradient(90deg, var(--neon-pink), var(--neon-blue), var(--neon-green)) 1;
+      }
+
+      header .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        position: relative;
+      }
+
+      .logo::before {
+        content: '';
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+        background: var(--neon-gradient);
+        border-radius: 50%;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: -1;
+        filter: blur(10px);
+      }
+
+      .logo:hover::before {
+        opacity: 0.3;
+      }
+
+      .logo img {
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--neon-blue);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--shadow-neon-blue);
+      }
+
+      .logo img:hover {
+        transform: scale(1.15) rotate(10deg);
+        border-color: var(--neon-pink);
+        box-shadow: var(--shadow-neon-pink);
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--text-primary);
+        font-weight: 600;
+        padding: 0.8rem 1.5rem;
+        border-radius: 30px;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+        border: 2px solid transparent;
+        background: var(--glass-light);
+        backdrop-filter: blur(10px);
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+      }
+
+      nav a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: var(--secondary-gradient);
+        transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: -1;
+      }
+
+      nav a::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        background: radial-gradient(circle, var(--neon-blue) 0%, transparent 70%);
+        transition: all 0.4s ease;
+        transform: translate(-50%, -50%);
+        z-index: -2;
+      }
+
+      nav a:hover::before,
+      nav a.active::before {
+        left: 0;
+      }
+
+      nav a:hover::after,
+      nav a.active::after {
+        width: 100px;
+        height: 100px;
+      }
+
+      nav a:hover,
+      nav a.active {
+        color: var(--text-light);
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-neon-blue);
+        border-color: var(--neon-blue);
+        text-shadow: 0 0 10px var(--neon-blue);
+      }
+
+      .dark-mode-btn {
+        background: var(--glass-bg);
+        border: 2px solid var(--neon-purple);
+        color: var(--text-primary);
+        padding: 0.8rem;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.3rem;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        backdrop-filter: blur(15px);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .dark-mode-btn::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        background: var(--neon-purple);
+        border-radius: 50%;
+        transition: all 0.4s ease;
+        transform: translate(-50%, -50%);
+        z-index: -1;
+      }
+
+      .dark-mode-btn:hover::before {
+        width: 100px;
+        height: 100px;
+      }
+
+      .dark-mode-btn:hover {
+        transform: scale(1.2) rotate(20deg);
+        color: var(--text-light);
+        box-shadow: var(--shadow-neon-purple);
+        border-color: var(--neon-pink);
+      }
+
+      /* Hero section cyberpunk */
+      .hero-postres {
+        background: var(--dark-gradient);
+        padding: 6rem 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        border-bottom: 3px solid var(--neon-pink);
+      }
+
+      .hero-postres::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+          linear-gradient(45deg, transparent 30%, rgba(255, 0, 127, 0.1) 50%, transparent 70%),
+          linear-gradient(-45deg, transparent 30%, rgba(0, 212, 255, 0.1) 50%, transparent 70%);
+        animation: neonSweep 8s ease-in-out infinite;
+      }
+
+      @keyframes neonSweep {
+        0%, 100% { 
+          transform: translateX(-100%) rotate(0deg);
+          opacity: 0.3;
+        }
+        50% { 
+          transform: translateX(100%) rotate(180deg);
+          opacity: 0.8;
+        }
+      }
+
+      .hero-postres::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, var(--neon-blue) 0%, transparent 70%);
+        transform: translate(-50%, -50%);
+        opacity: 0.1;
+        animation: pulse 4s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { 
+          transform: translate(-50%, -50%) scale(1);
+          opacity: 0.1;
+        }
+        50% { 
+          transform: translate(-50%, -50%) scale(1.5);
+          opacity: 0.3;
+        }
+      }
+
+      .hero-postres .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-postres h1 {
+        font-size: 4rem;
+        font-weight: 900;
+        color: var(--text-light);
+        margin-bottom: 1.5rem;
+        background: var(--neon-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-shadow: 0 0 30px var(--neon-blue);
+        animation: neonGlow 3s ease-in-out infinite;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        position: relative;
+      }
+
+      .hero-postres h1::before {
+        content: attr(data-text);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--secondary-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        z-index: -1;
+        animation: glitch 4s ease-in-out infinite;
+      }
+
+      @keyframes neonGlow {
+        0%, 100% { 
+          filter: brightness(1) drop-shadow(0 0 20px var(--neon-blue));
+        }
+        50% { 
+          filter: brightness(1.3) drop-shadow(0 0 40px var(--neon-pink));
+        }
+      }
+
+      @keyframes glitch {
+        0%, 90%, 100% { 
+          transform: translate(0);
+          opacity: 0;
+        }
+        95% { 
+          transform: translate(2px, -2px);
+          opacity: 0.8;
+        }
+      }
+
+      .hero-postres p {
+        font-size: 1.4rem;
+        color: var(--text-secondary);
+        margin-bottom: 3rem;
+        opacity: 0.9;
+        font-weight: 300;
+        letter-spacing: 1px;
+        text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+      }
+
+      /* Sección de postres futurista */
+      .postres-section {
+        padding: 5rem 0;
+        background: var(--primary-gradient);
+        position: relative;
+        border-top: 2px solid var(--neon-green);
+      }
+
+      .postres-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+          repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 98px,
+            rgba(0, 212, 255, 0.03) 100px
+          ),
+          repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 98px,
+            rgba(255, 0, 127, 0.03) 100px
+          );
+        opacity: 0.5;
+      }
+
+      .postres-section::after {
+        content: '';
+        position: absolute;
+        top: 20%;
+        right: 10%;
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle, var(--neon-green) 0%, transparent 70%);
+        opacity: 0.1;
+        animation: floatRight 12s ease-in-out infinite;
+      }
+
+      @keyframes floatRight {
+        0%, 100% { 
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% { 
+          transform: translateY(-30px) rotate(180deg);
+        }
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 2;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .section-title h2 {
+        font-size: 3rem;
+        font-weight: 900;
+        background: var(--accent-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1.5rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        position: relative;
+        text-shadow: 0 0 20px var(--neon-purple);
+      }
+
+      .section-title h2::after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        width: 100px;
+        height: 3px;
+        background: var(--neon-gradient);
+        transform: translateX(-50%);
+        border-radius: 2px;
+        box-shadow: 0 0 10px var(--neon-blue);
+      }
+
+      .section-title p {
+        font-size: 1.2rem;
+        color: var(--text-secondary);
+        max-width: 700px;
+        margin: 0 auto;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        line-height: 1.8;
+      }
+
+      /* Grid de postres futurista */
+      .postres-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 2.5rem;
+        margin-top: 3rem;
+      }
+
+      .postre-card {
+        background: var(--glass-bg);
+        backdrop-filter: blur(25px);
+        border: 2px solid var(--glass-border);
+        border-radius: 25px;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--shadow-card);
+      }
+
+      .postre-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: var(--neon-gradient);
+        opacity: 0;
+        transition: all 0.5s ease;
+        z-index: -1;
+        transform: skewX(-45deg);
+      }
+
+      .postre-card::after {
+        content: '';
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: var(--neon-gradient);
+        border-radius: 25px;
+        opacity: 0;
+        transition: opacity 0.5s ease;
+        z-index: -2;
+        filter: blur(10px);
+      }
+
+      .postre-card:hover::before {
+        left: 100%;
+        opacity: 0.1;
+      }
+
+      .postre-card:hover::after {
+        opacity: 0.6;
+      }
+
+      .postre-card:hover {
+        transform: translateY(-15px) scale(1.03);
+        box-shadow: var(--shadow-neon-blue);
+        border-color: var(--neon-blue);
+      }
+
+      .postre-card:nth-child(2n):hover {
+        box-shadow: var(--shadow-neon-pink);
+        border-color: var(--neon-pink);
+      }
+
+      .postre-card:nth-child(3n):hover {
+        box-shadow: var(--shadow-neon-green);
+        border-color: var(--neon-green);
+      }
+
+      .postre-image {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin-bottom: 2rem;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 3px solid var(--neon-blue);
+        position: relative;
+        filter: brightness(0.9) contrast(1.1);
+      }
+
+      .postre-image::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(45deg, transparent 30%, rgba(0, 212, 255, 0.2) 50%, transparent 70%);
+        opacity: 0;
+        transition: opacity 0.5s ease;
+        border-radius: 17px;
+      }
+
+      .postre-card:hover .postre-image::before {
+        opacity: 1;
+      }
+
+      .postre-card:hover .postre-image {
+        transform: scale(1.08) rotate(2deg);
+        border-color: var(--neon-pink);
+        filter: brightness(1.1) contrast(1.2) saturate(1.3);
+        box-shadow: var(--shadow-neon-blue);
+      }
+
+      .postre-card:nth-child(2n):hover .postre-image {
+        border-color: var(--neon-green);
+        box-shadow: var(--shadow-neon-green);
+      }
+
+      .postre-card h3 {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+        background: var(--accent-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-shadow: 0 0 20px var(--neon-purple);
+      }
+
+      .postre-description {
+        color: var(--text-secondary);
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.6;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .postre-price {
+        font-size: 1.5rem;
+        font-weight: 900;
+        background: var(--warm-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1.5rem;
+        text-shadow: 0 0 15px var(--neon-orange);
+        letter-spacing: 1px;
+      }
+
+      .order-btn {
+        background: var(--secondary-gradient);
+        color: var(--text-light);
+        border: 2px solid var(--neon-pink);
+        padding: 1rem 2.5rem;
+        border-radius: 35px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--shadow-neon-pink);
+        position: relative;
+        overflow: hidden;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.9rem;
+      }
+
+      .order-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: var(--neon-gradient);
+        transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: -1;
+      }
+
+      .order-btn::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+        transition: all 0.4s ease;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+      }
+
+      .order-btn:hover::before {
+        left: 0;
+      }
+
+      .order-btn:hover::after {
+        width: 200px;
+        height: 200px;
+      }
+
+      .order-btn:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: var(--shadow-neon-blue);
+        border-color: var(--neon-blue);
+        text-shadow: 0 0 10px var(--neon-blue);
+      }
+
+      .postre-card:nth-child(2n) .order-btn {
+        border-color: var(--neon-green);
+        box-shadow: var(--shadow-neon-green);
+      }
+
+      .postre-card:nth-child(2n) .order-btn:hover {
+        border-color: var(--neon-pink);
+        box-shadow: var(--shadow-neon-pink);
+      }
+
+      .postre-card:nth-child(3n) .order-btn {
+        border-color: var(--neon-blue);
+        box-shadow: var(--shadow-neon-blue);
+      }
+
+      .postre-card:nth-child(3n) .order-btn:hover {
+        border-color: var(--neon-green);
+        box-shadow: var(--shadow-neon-green);
+      }
+
+      /* Footer cyberpunk */
+      footer {
+        background: var(--dark-gradient);
+        padding: 4rem 0 2rem;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        border-top: 3px solid var(--neon-pink);
+      }
+
+      footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+          radial-gradient(circle at 20% 30%, rgba(255, 0, 127, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 80% 70%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 50% 50%, rgba(57, 255, 20, 0.05) 0%, transparent 50%);
+        animation: footerGlow 10s ease-in-out infinite;
+      }
+
+      @keyframes footerGlow {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.7; }
+      }
+
+      .social-media {
+        margin-bottom: 3rem;
+        position: relative;
+        z-index: 2;
+      }
+
+      .social-media ul {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        list-style: none;
+      }
+
+      .social-media a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(15px);
+        border: 2px solid var(--neon-blue);
+        border-radius: 50%;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .social-media a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--neon-gradient);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        border-radius: 50%;
+      }
+
+      .social-media a:hover::before {
+        opacity: 0.2;
+      }
+
+      .social-media a:hover {
+        transform: translateY(-8px) scale(1.2) rotate(10deg);
+        box-shadow: var(--shadow-neon-blue);
+        border-color: var(--neon-pink);
+      }
+
+      .social-media a:nth-child(2n):hover {
+        box-shadow: var(--shadow-neon-pink);
+        border-color: var(--neon-green);
+      }
+
+      .social-media a:nth-child(3n):hover {
+        box-shadow: var(--shadow-neon-green);
+        border-color: var(--neon-purple);
+      }
+
+      .social-media img {
+        width: 28px;
+        height: 28px;
+        filter: brightness(0) invert(1);
+        position: relative;
+        z-index: 2;
+      }
+
+      footer p {
+        color: var(--text-secondary);
+        font-size: 1rem;
+        opacity: 0.9;
+        position: relative;
+        z-index: 2;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+      }
+
+      .go-top-btn {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        background: var(--secondary-gradient);
+        color: var(--text-light);
+        border: 2px solid var(--neon-purple);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        font-size: 1.4rem;
+        cursor: pointer;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--shadow-neon-purple);
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        backdrop-filter: blur(15px);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .go-top-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--neon-gradient);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        border-radius: 50%;
+      }
+
+      .go-top-btn.visible {
+        opacity: 1;
+        visibility: visible;
+        animation: bounceIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      }
+
+      @keyframes bounceIn {
+        0% {
+          transform: scale(0) rotate(180deg);
+          opacity: 0;
+        }
+        50% {
+          transform: scale(1.2) rotate(90deg);
+        }
+        100% {
+          transform: scale(1) rotate(0deg);
+          opacity: 1;
+        }
+      }
+
+      .go-top-btn:hover::before {
+        opacity: 0.3;
+      }
+
+      .go-top-btn:hover {
+        transform: translateY(-5px) scale(1.15) rotate(15deg);
+        box-shadow: var(--shadow-neon-blue);
+        border-color: var(--neon-blue);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-postres h1 {
+          font-size: 2.5rem;
+        }
+
+        .postres-grid {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+        }
+
+        nav ul {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        header .container {
+          flex-direction: column;
+          gap: 1rem;
+        }
+      }
+
+      /* Animaciones adicionales */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .postre-card {
+        animation: fadeInUp 0.6s ease-out;
+      }
+
+      .postre-card:nth-child(1) { animation-delay: 0.1s; }
+      .postre-card:nth-child(2) { animation-delay: 0.2s; }
+      .postre-card:nth-child(3) { animation-delay: 0.3s; }
+      .postre-card:nth-child(4) { animation-delay: 0.4s; }
+      .postre-card:nth-child(5) { animation-delay: 0.5s; }
+      .postre-card:nth-child(6) { animation-delay: 0.6s; }
+
+      /* Modo oscuro */
+      .dark-mode {
+        --text-primary: #e2e8f0;
+        --text-secondary: #cbd5e0;
+        --glass-bg: rgba(0, 0, 0, 0.3);
+        --glass-border: rgba(255, 255, 255, 0.1);
+      }
+
+      .dark-mode body {
+        background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+      }
+
+      .dark-mode .postre-card {
+        background: rgba(0, 0, 0, 0.4);
+        border-color: rgba(255, 255, 255, 0.1);
+      }
+    </style>
+
+    <script>
+      function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+          "darkMode",
+          document.body.classList.contains("dark-mode")
+        );
+      }
+
+      window.onload = function () {
+        if (localStorage.getItem("darkMode") === "true")
+          document.body.classList.add("dark-mode");
+        
+        // Mostrar botón de ir arriba
+        window.addEventListener('scroll', function() {
+          const goTopBtn = document.getElementById('goTopBtn');
+          if (window.scrollY > 300) {
+            goTopBtn.classList.add('visible');
+          } else {
+            goTopBtn.classList.remove('visible');
+          }
+        });
+      };
+
+      function scrollToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+
+      function orderDessert(dessertName) {
+        alert(`🚀 ORDEN PROCESADA EXITOSAMENTE 🚀\n\n${dessertName} está siendo compilado en nuestros laboratorios culinarios.\n\nEstado: PREPARANDO CON ALGORITMOS DE AMOR ⚡\nTiempo estimado: CALCULANDO... 🔄`);
+      }
+    </script>
+  </head>
+  <body>
+    <!-- 🚀 PALETA CYBERPUNK FUTURISTA - UX/UI REVOLUCIONARIO 🚀 -->
+    
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img
+            src="imagenes/logo.jpg"
+            alt="Logo El sazón de Juanita"
+            loading="lazy"
+          />
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">🏠 Inicio</a></li>
+            <li><a href="menu.html">🍽️ Menú</a></li>
+            <li>
+              <a href="postres.html" class="active" aria-current="page">🍰 Postres</a>
+            </li>
+            <li><a href="contacto.html">📞 Contacto</a></li>
+          </ul>
+          <button
+            class="dark-mode-btn"
+            onclick="toggleDarkMode()"
+            aria-label="Cambiar modo oscuro"
+            title="Cambiar modo oscuro"
+          >
+            🌙
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-postres">
+      <div class="container">
+        <h1 data-text="🍰 POSTRES FUTURISTAS">🍰 POSTRES FUTURISTAS</h1>
+        <p>Experimenta sabores del futuro con nuestras creaciones cyberpunk llenas de tecnología y sabor</p>
+      </div>
+    </section>
+
+    <!-- Postres Section -->
+    <main>
+      <section class="postres-section">
+        <div class="container">
+          <div class="section-title">
+            <h2>ARSENAL DULCE DIGITAL</h2>
+            <p>Cada postre es una fusión perfecta entre tradición artesanal y innovación futurista, diseñada para hackear tus sentidos</p>
+          </div>
+          
+          <div class="postres-grid" role="list">
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/paydelimon.jpg"
+                alt="Pay de Limón casero"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>⚡ CYBER LIMÓN v2.0</h3>
+              <p class="postre-description">
+                Pay bioingeniería con matriz cremosa de limón cuántico y base crujiente de nano-galletas. 
+                Algoritmo perfecto entre dulzura y acidez programada.
+              </p>
+              <div class="postre-price">$55 MXN // SLICE</div>
+              <button class="order-btn" onclick="orderDessert('Cyber Limón v2.0')">
+                ⚡ HACKEAR SABOR
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/fresasconcrema.jpg"
+                alt="Fresas con crema frescas"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🔴 NEON BERRIES MATRIX</h3>
+              <p class="postre-description">
+                Fresas genéticamente optimizadas sumergidas en crema neural batida con IA. 
+                Protocolo perfecto de frescura digital y cremosidad sintética.
+              </p>
+              <div class="postre-price">$40 MXN // UNIT</div>
+              <button class="order-btn" onclick="orderDessert('Neon Berries Matrix')">
+                🔴 ACTIVAR CÓDIGO
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/carlotalimon.jpg"
+                alt="Carlota de limón artesanal"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>💚 RETRO CARLOTA 8-BIT</h3>
+              <p class="postre-description">
+                Arquitectura tradicional mexicana con layers de galletas María digitalizadas y crema de limón pixelada. 
+                Un clásico retro-futurista que trasciende el tiempo.
+              </p>
+              <div class="postre-price">$35 MXN // STACK</div>
+              <button class="order-btn" onclick="orderDessert('Retro Carlota 8-Bit')">
+                💚 LOAD GAME
+              </button>
+            </article>
+
+            <!-- Postres adicionales para mejor experiencia -->
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Flan casero"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🟡 QUANTUM FLAN OS</h3>
+              <p class="postre-description">
+                Sistema operativo de flan con kernel de caramelo dorado, compilado con leche fresca y drivers de vainilla natural. 
+                Interfaz suave, cremosa y optimizada para máximo sabor.
+              </p>
+              <div class="postre-price">$45 MXN // LICENSE</div>
+              <button class="order-btn" onclick="orderDessert('Quantum Flan OS')">
+                🟡 INSTALL NOW
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Tres leches"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🔵 TRIPLE MILK PROTOCOL</h3>
+              <p class="postre-description">
+                Bizcocho esponjoso con arquitectura de tres capas de leche sincronizadas y terminal de crema batida. 
+                Un programa que ejecuta sabor directo en tu sistema gustativo.
+              </p>
+              <div class="postre-price">$50 MXN // PROCESS</div>
+              <button class="order-btn" onclick="orderDessert('Triple Milk Protocol')">
+                🔵 RUN SCRIPT
+              </button>
+            </article>
+
+            <article class="postre-card" role="listitem">
+              <img
+                src="imagenes/logo.jpg"
+                alt="Gelatina de mosaico"
+                class="postre-image"
+                loading="lazy"
+              />
+              <h3>🟣 PIXEL ART GELATIN</h3>
+              <p class="postre-description">
+                Gelatina RGB con cubos de diferentes sabores renderizados en base de leche condensada comprimida. 
+                Experiencia multijugador divertida para toda la red familiar.
+              </p>
+              <div class="postre-price">$30 MXN // RENDER</div>
+              <button class="order-btn" onclick="orderDessert('Pixel Art Gelatin')">
+                🟣 COMPILE ART
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="social-media">
+          <ul>
+            <li>
+              <a href="https://facebook.com" aria-label="Facebook" target="_blank">
+                <img src="imagenes/facebook.png" alt="Facebook" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" aria-label="Instagram" target="_blank">
+                <img src="imagenes/instagram.png" alt="Instagram" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com" aria-label="Twitter" target="_blank">
+                <img src="imagenes/gorjeo.png" alt="Twitter" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com" aria-label="Tiktok" target="_blank">
+                <img src="imagenes/redes-sociales.png" alt="Tiktok" loading="lazy" />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <p>&copy; 2025 El sazón de Juanita. Todos los derechos reservados. Hecho con 💖</p>
+      </div>
+    </footer>
+
+    <!-- Botón ir arriba -->
+    <button id="goTopBtn" class="go-top-btn" onclick="scrollToTop()" aria-label="Ir arriba" title="Ir arriba">
+      ⬆️
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

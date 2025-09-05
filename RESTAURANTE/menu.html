@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg">
+        <link rel="apple-touch-icon" sizes="180x180" href="imagenes/logo.jpg">
+        <link rel="icon" type="image/jpeg" sizes="32x32" href="imagenes/logo.jpg">
+        <link rel="icon" type="image/jpeg" sizes="16x16" href="imagenes/logo.jpg">
+        <link rel="manifest" href="manifest.json">
+        <meta name="theme-color" content="#a1cdee">
+        <title>Menú | El sazón de Juanita</title>
+        <meta name="description" content="Conoce el menú de El sazón de Juanita. Disfruta de nuestros deliciosos tacos, quesadillas y más.">
+        <!-- Open Graph -->
+        <meta property="og:title" content="Menú | El sazón de Juanita">
+        <meta property="og:description" content="Conoce el menú de El sazón de Juanita. Disfruta de nuestros deliciosos tacos, quesadillas y más.">
+        <meta property="og:image" content="imagenes/logo.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://tusitio.com/menu.html">
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Menú | El sazón de Juanita">
+        <meta name="twitter:description" content="Conoce el menú de El sazón de Juanita. Disfruta de nuestros deliciosos tacos, quesadillas y más.">
+        <meta name="twitter:image" content="imagenes/logo.jpg">
+        <script>
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+                localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
+            }
+            window.onload = function() {
+                if(localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');
+            }
+        </script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo El sazón de Juanita" loading="lazy">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html" class="active" aria-current="page">Menú</a></li>
+                <li><a href="postres.html">Postres</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button onclick="toggleDarkMode()" aria-label="Cambiar modo oscuro" style="margin-left:1rem;">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Menú Section -->
+    <main>
+        <section id="menu" class="menu">
+            <h1>Nuestro Menú</h1>
+            <div class="menu-items" role="list">
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/pambazos.jpg" alt="Pambazos con papas y chorizo" loading="lazy">
+                    <h2>Pambazos</h2>
+                    <span class="price">$20 MXN</span>
+                </article>
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/sopes.jpg" alt="Sopes de frijol y carne" loading="lazy">
+                    <h2>Sopes</h2>
+                    <span class="price">$25 MXN</span>
+                </article>
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/Quesadillas.jpg" alt="Quesadillas de queso y hongos" loading="lazy">
+                    <h2>Quesadillas</h2>
+                    <span class="price">$25 MXN</span>
+                </article>
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/Tacos de suadero.jpg" alt="Tacos de suadero" loading="lazy">
+                    <h2>Tacos de suadero</h2>
+                    <span class="price">$15 MXN</span>
+                </article>
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/Gringas.jpg" alt="Gringas de pastor" loading="lazy">
+                    <h2>Gringas</h2>
+                    <span class="price">$15 MXN</span>
+                </article>
+                <article class="menu-item" role="listitem">
+                    <img src="imagenes/Jugodelvalle.jpg" alt="Jugo del Valle y refrescos" loading="lazy">
+                    <h2>Jugo del Valle</h2>
+                    <span class="price">$12 MXN</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer mejorado -->
+    <footer>
+        <div class="social-media">
+            <ul>
+                <li><a href="https://facebook.com" aria-label="Facebook" target="_blank"><img src="imagenes/facebook.png" alt="Facebook" loading="lazy"></a></li>
+                <li><a href="https://instagram.com" aria-label="Instagram" target="_blank"><img src="imagenes/instagram.png" alt="Instagram" loading="lazy"></a></li>
+                <li><a href="https://twitter.com" aria-label="Twitter" target="_blank"><img src="imagenes/gorjeo.png" alt="Twitter" loading="lazy"></a></li>
+                <li><a href="https://tiktok.com" aria-label="Tiktok" target="_blank"><img src="imagenes/redes-sociales.png" alt="Tiktok" loading="lazy"></a></li>
+            </ul>
+        </div>
+        <p>&copy; 2025 El sazón de Juanita. Todos los derechos reservados.</p>
+        <button id="goTopBtn" aria-label="Ir arriba" title="Ir arriba">⬆️</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

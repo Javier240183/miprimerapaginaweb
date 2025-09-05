@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba - El sazón de Juanita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="padding: 20px; text-align: center;">
+        <h1>🎉 ¡Prueba de Mejoras!</h1>
+        <p>Si ves este texto con los estilos aplicados, las mejoras están funcionando.</p>
+        
+        <div class="hero" style="min-height: 200px; margin: 20px 0;">
+            <div class="hero-content">
+                <h2>Fondo Animado Funcionando</h2>
+                <p>Deberías ver un gradiente que cambia de colores</p>
+            </div>
+        </div>
+        
+        <div class="menu-items" style="margin: 20px 0;">
+            <div class="menu-item" style="width: 300px; margin: 0 auto;">
+                <h3>Elemento con Animación</h3>
+                <p>Este elemento debería tener efectos hover</p>
+            </div>
+        </div>
+        
+        <button onclick="toggleDarkMode()" class="btn-primary">
+            🌙 Probar Modo Oscuro
+        </button>
+        
+        <button id="goTopBtn" style="position: relative; display: inline-block; margin: 10px;">
+            ⬆️ Botón Ir Arriba
+        </button>
+        
+        <div style="margin-top: 30px; padding: 20px; background: linear-gradient(90deg, #a6df56 60%, #f8fafc 100%); border-radius: 12px;">
+            <h3>Prueba de Iconos de Redes Sociales:</h3>
+            <div style="display: flex; justify-content: center; gap: 18px; margin: 12px 0;">
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.1);">
+                    <img src="imagenes/facebook.png" alt="Facebook" style="width: 24px; height: 24px;">
+                </a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.1);">
+                    <img src="imagenes/instagram.png" alt="Instagram" style="width: 24px; height: 24px;">
+                </a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.1);">
+                    <img src="imagenes/gorjeo.png" alt="Twitter" style="width: 24px; height: 24px;">
+                </a>
+            </div>
+            <p>Los iconos ahora deberían verse del tamaño correcto (24px)</p>
+        </div>
+        
+        <div style="margin-top: 30px; padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+            <h3>Prueba de Imagen Carlota de Limón:</h3>
+            <div style="max-width: 300px; margin: 0 auto;">
+                <img src="imagenes/carlotalimon.jpg" alt="Carlota de limón" style="width: 100%; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                <p style="margin-top: 10px; text-align: center;">Si ves esta imagen, la carlota de limón está funcionando correctamente</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
